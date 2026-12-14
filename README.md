@@ -1,5 +1,9 @@
 # EthicalHackingAgent 🛡️
 
+![Python](https://img.shields.io/badge/Python-3.11-3776AB?logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-dashboard-009688?logo=fastapi&logoColor=white)
+![Tests](https://img.shields.io/badge/tests-pytest-green)
+
 A Python-based local web security scanner featuring passive security checks, a web dashboard, scan history, finding comparisons, and JSON/HTML reports.
 
 ## Overview
@@ -133,7 +137,8 @@ No license has been specified yet. Add a license file if you intend to define pe
 ---
 
 **Author:** [dhxxrxxn12](https://github.com/dhxxrxxn12)
-<<<<<<< HEAD
-=======
 
->>>>>>> 5306f0bd18f95042a64f98beb357f6a3670455db
+## Status & roadmap
+
+Actively maintained. Roadmap: richer passive checks (TLS/certificate
+analysis), scheduled scans, and SARIF export for CI integration.
